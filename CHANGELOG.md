@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.12.4](https://github.com/Da-Be-Ru/DynamicQuantities.jl/compare/v1.12.3...v1.12.4) (2026-05-06)
+
+
+### Bug Fixes
+
+* disambiguate measurement fast division ([#207](https://github.com/Da-Be-Ru/DynamicQuantities.jl/issues/207)) ([f4251ac](https://github.com/Da-Be-Ru/DynamicQuantities.jl/commit/f4251aca018343713719d9bceaa93ff17db57ff8))
+* handle broadcast allocation for range-backed QuantityArray ([#218](https://github.com/Da-Be-Ru/DynamicQuantities.jl/issues/218)) ([fcb754c](https://github.com/Da-Be-Ru/DynamicQuantities.jl/commit/fcb754ce6eafe1a3ecf67ab3abdbd5c2ec3a1d17))
+* hash symbolic quantities structurally ([#213](https://github.com/Da-Be-Ru/DynamicQuantities.jl/issues/213)) ([98e91fc](https://github.com/Da-Be-Ru/DynamicQuantities.jl/commit/98e91fc251281a13cc17760b9f90f93ba483c261))
+
 ## [1.12.3](https://github.com/JuliaPhysics/DynamicQuantities.jl/compare/v1.12.2...v1.12.3) (2026-04-23)
 
 
